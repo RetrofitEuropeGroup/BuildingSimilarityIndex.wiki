@@ -1,27 +1,14 @@
 # Introduction
-Post-war neighbourhoods in the Netherlands were often developed within the same construction project.
-This means you can often find multiple buildings of the same type per neighbourhood. 
+Post-war neighborhoods in the Netherlands were often developed as part of unified construction projects. As a result, many areas feature multiple buildings of the same architectural type. For instance, in **Figure 1**, different types of single-family homes are visible across the neighbourhood.
 
 ![maps](https://github.com/user-attachments/assets/60f08051-b903-4b03-9150-d04ca69f9310)
-Figure 1: birds eye view of Liendert, Amersfoort. Credits: Google, 2024
+Figure 1: Bird's-eye view of Liendert, Amersfoort. Credits: Google, 2024
 
-Humans can easily differentiate the different (sub)types of buildings in this image.
-Looking at figure 1 for instance, the following typologies can be defined:
-1. Single family
-  1 2 level, orange roof
-  2 3 level, orange roof
-  3 3 level, dar roof
-
-2. Multi-family
-2.1 lowrise, gallery
-2.2. highrise, 
-
-1. Learn Basics
-   1. HTML
-   2. CSS
-   7. Javascript
-
-Knowing this information can help to better understand the built environment.
-
+While humans can easily distinguish between different building (sub)types, identifying them on a large scale is not practical. Yet, this information is highly valuable, particularly in sectors like renovation. Different building types often require unique renovation strategies. By understanding the distribution and quantity of each type, more efficient planning and resource allocation can be achieved during renovation projects.
 
 # The approach
+
+# Results
+
+TODO: do a 
+
