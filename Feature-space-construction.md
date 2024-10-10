@@ -5,11 +5,11 @@ All geometrical features and additional features are combined into a single feat
 
 The similarity between two buildings is given by the Euclidean distance in this feature space,
 
+$$
+d(x_{i}, x_{j}) = \sqrt{\sum_{k \in F} w_{k}^{2}(x_{i}^{(k)} - x_{j}^{(k)})^{2}}
+$$
 
-$$d(\mathbf{x}_i, \mathbf{x}_j) = \sqrt{\sum_{k \in F} w_{k}^{2}\left(x_{i}^{(k)} - x_{j}^{(k)})\right)^2}.$$
-
-
-where $i,j$ denote the data instances (samples) in the dataset and $k$ sums over all unique features.
+where $i,j$ denote the data instances (samples) in the dataset and $k$ sums over all unique features, so $x_{i}^{k}$ denotes the $k$-th feature of the $i$-th data instance.
 
 ## 2D footprint features
 The distance metric defined above provides a method for comparing the similarity of two building footprints. However, comparing a large number of buildings (e.g. all buildings in The Netherlands), pairwise is intractable computationally, as this scales quadratically with the dataset size. Rather, the strategy employed here is to find a small number of reference polygons $\mathcal{P}$ with large distinctive power and compute the distance from each building in The Netherlands to this small set of reference polygons. This scales linear with the number of buildings in the dataset.
